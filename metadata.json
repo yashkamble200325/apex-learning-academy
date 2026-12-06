@@ -1,0 +1,6 @@
+{
+  "name": "Apex Learning Academy",
+  "description": "Building Knowledge. Creating Futures. Coaching institute website with integrated Admin and Staff dashboards in Navi Mumbai (Demo Showcase).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
